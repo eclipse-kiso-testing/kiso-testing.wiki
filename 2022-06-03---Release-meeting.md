@@ -1,5 +1,3 @@
-# 2022-06-03 - Release meeting
-
 ## Participants
 @sebastianpfischer
 @pog3k
