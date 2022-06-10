@@ -3,6 +3,8 @@
 @pog3k
 @TedRio
 @sebclrsn
+@Mcthomas777
+@BKaDamien
 
 ## Review issues
 What should we add?
