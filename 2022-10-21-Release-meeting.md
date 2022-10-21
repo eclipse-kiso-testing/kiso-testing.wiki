@@ -18,4 +18,4 @@ https://github.com/eclipse/kiso-testing/milestone/9
 -> Status #60?
 
 ## Content of release 0.21.0
-?
+[0.21.0](https://github.com/eclipse/kiso-testing/milestone/11) -> ok
